@@ -1,6 +1,6 @@
 # MIRROR — Un computer composto dalla rete
 
-*Associazione Covo Malvagio — Istituto di Ricerca Informatica Sperimentale*  
+*Associazione Covo Malvagio — Istituto di Ricerca Informatica Sperimentale*
 *20 dicembre 2026*
 
 ## E se il computer non fosse più una macchina?
