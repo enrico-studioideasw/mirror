@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+*.pem
+*.key
+*.sqlite
+*.sqlite3
+*.db
+*.log
+*.tmp
+.venv/
+venv/
+
+# Configurazioni e stato reali del laboratorio restano fuori dal repository.
+portal-db.json
+state/
+runtime/
+mirror-storage-v0/deploy/*.json

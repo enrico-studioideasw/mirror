@@ -1,0 +1,29 @@
+{
+  "MIRROR_PORTAL": "http://192.168.2.51:8080/mirror/announce",
+  "MIRROR_PORTAL_SECONDS": 30,
+  "state_file": "mirror-agent-state.json",
+  "connector": {
+    "host": "0.0.0.0",
+    "public_host": "192.168.2.39",
+    "port": 8765,
+    "storage_root": "mirror-storage"
+  },
+  "resources": {
+    "disk": {
+      "enabled": true,
+      "visibility": "private",
+      "path": "C:\\",
+      "export_percent": 25
+    },
+    "ram": {
+      "enabled": true,
+      "visibility": "private",
+      "export_percent": 10
+    },
+    "vcpu": {
+      "enabled": true,
+      "visibility": "private",
+      "slots": 4
+    }
+  }
+}

@@ -1,0 +1,14 @@
+[Unit]
+Description=MIRROR vCPU worker
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=/opt/mirror
+ExecStart=/usr/bin/python3 /opt/mirror/vcpu_service.py --config /etc/mirror/vcpu.json --certificate /etc/mirror/cert.pem --private-key /etc/mirror/key.pem
+Restart=on-failure
+RestartSec=2
+
+[Install]
+WantedBy=multi-user.target

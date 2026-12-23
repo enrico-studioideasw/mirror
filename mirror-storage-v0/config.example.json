@@ -1,0 +1,14 @@
+{
+  "node_id": "covo-lab-v0",
+  "resource_id": "covo-lab/disk-v0",
+  "storage_root": "/var/lib/mirror-storage-v0/allocations",
+  "offer_bytes": 1073741824,
+  "reserve_fraction": 0.25,
+  "quote_seconds": 300,
+  "host": "127.0.0.1",
+  "port": 7444,
+  "nbd_host": "127.0.0.1",
+  "nbd_public_host": "127.0.0.1",
+  "nbd_port": 10809,
+  "auth_token": "SOSTITUIRE-CON-UN-TOKEN-CASUALE"
+}

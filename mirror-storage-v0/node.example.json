@@ -1,0 +1,51 @@
+{
+  "node_id": "covo-lab-v0",
+  "MIRROR_PORTAL": "http://127.0.0.1:8080/mirror/announce",
+  "MIRROR_PORTAL_SECONDS": 60,
+  "catalog": {
+    "host": "127.0.0.1",
+    "public_host": "mirror.example.net",
+    "port": 7443,
+    "auth_token": "SOSTITUIRE-CON-UN-TOKEN-CATALOGO"
+  },
+  "resources": [
+    {
+      "enabled": true,
+      "kind": "disk",
+      "resource_id": "covo-lab/disk",
+      "storage_root": "/var/lib/mirror-storage-v0/disk",
+      "export_percent": 25,
+      "price_um_per_mib_second": 1000,
+      "control_port": 7444,
+      "nbd_port": 10809,
+      "auth_token": "SOSTITUIRE-CON-UN-TOKEN-DISCO"
+    },
+    {
+      "enabled": true,
+      "kind": "ram",
+      "resource_id": "covo-lab/ram",
+      "storage_root": "/dev/shm/mirror-storage-v0",
+      "export_percent": 10,
+      "price_um_per_mib_second": 1000,
+      "control_port": 7445,
+      "nbd_port": 10810,
+      "auth_token": "SOSTITUIRE-CON-UN-TOKEN-RAM"
+    }
+  ],
+  "compute": [
+    {
+      "enabled": true,
+      "resource_id": "covo-lab/vcpu",
+      "slots": 2,
+      "control_port": 7450,
+      "auth_token": "SOSTITUIRE-CON-UN-TOKEN-VCPU",
+      "chroot_root": "/",
+      "job_root": "/var/lib/mirror-vcpu-v0/jobs",
+      "python": "/usr/bin/python3",
+      "chroot_command": "/usr/sbin/chroot",
+      "uid": 65534,
+      "gid": 65534,
+      "max_seconds": 60
+    }
+  ]
+}
